@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --maroon-deep: #4a121c;
+    --maroon-velvet: #5e1724;
+    --champagne-gold: #c8a870;
+    --champagne-light: #dfc390;
+    --warm-ivory: #faf6f0;
+    --soft-cream: #f3ece1;
+    --warm-beige: #e6dac8;
+    --dark-brown: #261815;
+    --espresso: #1b110f;
+    --muted-taupe: #6c5952;
+  }
+
+  html {
+    scroll-behavior: auto;
+    background-color: var(--warm-ivory);
+    color: var(--dark-brown);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background-color: var(--warm-ivory);
+    color: var(--dark-brown);
+  }
+}
+
+.font-serif-luxury {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-feature-settings: "liga" 1, "kern" 1, "onum" 1;
+}
+
+.font-sans-luxury {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Tactile fine cotton-archival film grain overlay (ultra-subtle luxury texture) */
+.atelier-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+/* Architectural editorial link underline */
+.editorial-link {
+  position: relative;
+  display: inline-block;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.55s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.editorial-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Refined couture button sliding fill (replaces generic flat hovers) */
+.couture-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.couture-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--btn-hover-bg, #dfc390);
+  transform: translateY(102%);
+  transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+  z-index: -1;
+}
+
+.couture-btn:hover::before {
+  transform: translateY(0%);
+}
+
+/* Subtle ambient hero Ken Burns zoom */
+@keyframes slowZoom {
+  0% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1.11);
+  }
+}
+
+.animate-hero-zoom {
+  animation: slowZoom 24s ease-in-out infinite alternate;
+}
+
+/* Smooth hairline scroll pulse */
+@keyframes scrollThread {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+  55% {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+  }
+}
+
+.animate-scroll-thread {
+  animation: scrollThread 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Seamless automatic luxury runway carousel */
+@keyframes runwayGlide {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-runway-glide {
+  animation: runwayGlide 38s linear infinite;
+}
+
+.runway-track:hover .animate-runway-glide {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-runway-glide {
+    animation: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gpu-layer {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom,
+  .animate-scroll-thread {
+    animation: none;
+  }
+}
