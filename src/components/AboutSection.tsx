@@ -227,7 +227,7 @@ export const AboutSection: React.FC = () => {
             >
               <img
                 ref={mainImgRef}
-                src="/images/artisan-maggam-frame.jpg"
+                src="./images/artisan-maggam-frame.jpg"
                 alt="Master artisan hand-embroidering gold zardosi Maggam work on silk stretched across a wooden adda frame"
                 loading="lazy"
                 className="h-full w-full object-cover gpu-layer"
@@ -240,7 +240,7 @@ export const AboutSection: React.FC = () => {
               className="hidden sm:block absolute bottom-0 left-0 w-[47%] aspect-[4/3] overflow-hidden border-[10px] border-[#FAF6F0] bg-[#E6DAC8] shadow-[0_28px_70px_-24px_rgba(38,24,21,0.28)] gpu-layer"
             >
               <img
-                src="/images/craft-anatomy-flatlay.jpg"
+                src="./images/craft-anatomy-flatlay.jpg"
                 alt="Pure silk thread spools, antique gold zari bobbins, pearls, and brass aari needles"
                 loading="lazy"
                 className="h-full w-full object-cover"

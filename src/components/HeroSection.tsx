@@ -90,7 +90,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Full-Screen Editorial Campaign Photography */}
       <div ref={bgRef} className="pointer-events-none absolute inset-0 gpu-layer">
         <img
-          src="/images/hero-bridal-campaign.jpg"
+          src="./images/hero-bridal-campaign.jpg"
           alt="Bespoke deep maroon bridal blouse and silk saree with antique champagne-gold Maggam zardosi embroidery"
           fetchPriority="high"
           decoding="async"

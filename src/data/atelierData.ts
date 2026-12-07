@@ -56,7 +56,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '4–6 Weeks',
     description:
       'Regal bridal blouses tailored to your exact posture—featuring sculpted elbow sleeves, raised 3D nakshi temple motifs, antique kasab zardosi, and hand-strung freshwater pearl edging.',
-    image: '/images/hero-maggam-blouse.jpg',
+    image: './images/hero-maggam-blouse.jpg',
     imagePosition: 'object-center',
     details: [
       'Custom 19-point couture tailoring & zero-sag shoulder engineering',
@@ -74,7 +74,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '3–5 Weeks',
     description:
       'Traditional South Indian Maggam embroidery worked taut on teakwood adda frames—blending antique bullion coils, peacock medallions, and micro cut-dana brilliance.',
-    image: '/images/bridal-peacock-blouse.jpg',
+    image: './images/bridal-peacock-blouse.jpg',
     imagePosition: 'object-[center_34%]',
     details: [
       'Iconic 3D temple peacock, lotus vine, and bridal story motifs',
@@ -92,7 +92,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '2–4 Weeks',
     description:
       'Feather-light interlocking chain-stitch Aari artistry ideal for intimate festivities, pelli kuthuru ceremonies, and all-day celebration wear without excess weight.',
-    image: '/images/macro-embroidery.jpg',
+    image: './images/macro-embroidery.jpg',
     imagePosition: 'object-center',
     details: [
       'Fluid floral creepers, French knots, and delicate seed-pearl clusters',
@@ -110,7 +110,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '4–6 Weeks',
     description:
       'Handloom Kanchipuram, Gadwal, and pure tissue silk sarees elevated with scalloped cutwork Maggam borders, corner pallu sprays, and hand-twisted silk kuchu tassels.',
-    image: '/images/saree-drape-editorial.jpg',
+    image: './images/saree-drape-editorial.jpg',
     imagePosition: 'object-center',
     details: [
       'Weight-calibrated border embroidery for effortless pleating',
@@ -128,7 +128,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '3–4 Weeks',
     description:
       'Rooted in Telugu and South Indian bridal temple heritage—classic kasu mala necklines, mango paisley sleeves, and antique gold zari borders designed to be passed down.',
-    image: '/images/artisan-maggam-frame.jpg',
+    image: './images/artisan-maggam-frame.jpg',
     imagePosition: 'object-center',
     details: [
       'Authentic temple gopuram, Annapakshi, and mango-paisley archives',
@@ -146,7 +146,7 @@ export const COLLECTIONS_LIST: CollectionItem[] = [
     leadTime: '2–3 Weeks',
     description:
       'Architectural necklines, tonal champagne-on-ivory Aari cutwork, sheer organza sleeves, and understated pearl scattering tailored for modern receptions and cocktails.',
-    image: '/images/contemporary-aari-editorial.jpg',
+    image: './images/contemporary-aari-editorial.jpg',
     imagePosition: 'object-center',
     details: [
       'Clean sweetheart, corset-inspired, and sheer boat-neck cuts',
@@ -164,7 +164,7 @@ export const SIGNATURE_PIECES: SignaturePiece[] = [
     category: 'Bridal Blouse',
     fabric: 'Pure Mulberry Raw Silk · Antique Zardosi',
     craftHours: '210 Hours',
-    image: '/images/bridal-couture-portrait.jpg',
+    image: './images/bridal-couture-portrait.jpg',
     aspect: 'portrait',
     offsetClass: 'lg:mt-0',
     imagePosition: 'object-[center_28%]',
@@ -176,7 +176,7 @@ export const SIGNATURE_PIECES: SignaturePiece[] = [
     category: 'Designer Saree',
     fabric: 'Handloom Silk · Cutwork Zari Border',
     craftHours: '195 Hours',
-    image: '/images/saree-drape-editorial.jpg',
+    image: './images/saree-drape-editorial.jpg',
     aspect: 'landscape',
     offsetClass: 'lg:mt-14',
     imagePosition: 'object-center',
@@ -188,7 +188,7 @@ export const SIGNATURE_PIECES: SignaturePiece[] = [
     category: 'Maggam Couture',
     fabric: 'Tussar-Mulberry Silk · 3D Nakshi Peacock',
     craftHours: '170 Hours',
-    image: '/images/bridal-peacock-blouse.jpg',
+    image: './images/bridal-peacock-blouse.jpg',
     aspect: 'tall',
     offsetClass: 'lg:-mt-6',
     imagePosition: 'object-[center_34%]',
@@ -200,7 +200,7 @@ export const SIGNATURE_PIECES: SignaturePiece[] = [
     category: 'Contemporary Aari',
     fabric: 'Pure Tissue Organza · Tonal Pearl Aari',
     craftHours: '130 Hours',
-    image: '/images/contemporary-aari-editorial.jpg',
+    image: './images/contemporary-aari-editorial.jpg',
     aspect: 'landscape',
     offsetClass: 'lg:mt-10',
     imagePosition: 'object-center',
@@ -212,7 +212,7 @@ export const SIGNATURE_PIECES: SignaturePiece[] = [
     category: 'Bridal Archive',
     fabric: 'Raw Silk · Emerald Kundan & Seed Pearls',
     craftHours: '185 Hours',
-    image: '/images/hero-maggam-blouse.jpg',
+    image: './images/hero-maggam-blouse.jpg',
     aspect: 'landscape',
     offsetClass: 'lg:mt-4',
     imagePosition: 'object-center',
@@ -228,7 +228,7 @@ export const CRAFT_STAGES: CraftStage[] = [
     description:
       'Every commission begins with an intimate consultation—studying your saree weave, jewellery neckline, and personal grace to hand-draft a one-of-one paper motif before a single thread is drawn.',
     detailMetric: '19-Point Posture Fit',
-    image: '/images/craft-anatomy-flatlay.jpg',
+    image: './images/craft-anatomy-flatlay.jpg',
     imagePosition: 'object-center',
   },
   {
@@ -239,7 +239,7 @@ export const CRAFT_STAGES: CraftStage[] = [
     description:
       'Pure silk is hand-stitched taut across our atelier’s seasoned teakwood Maggam cot. This calibrated tension ensures heavy zardosi motifs sit crisp, flat, and weightless against the skin.',
     detailMetric: 'Zero-Pucker Silk Tension',
-    image: '/images/artisan-maggam-frame.jpg',
+    image: './images/artisan-maggam-frame.jpg',
     imagePosition: 'object-center',
   },
   {
@@ -250,7 +250,7 @@ export const CRAFT_STAGES: CraftStage[] = [
     description:
       'Master karigars weave antique gold kasab coils, French knots, Japanese glass cut-dana, and individually knotted freshwater seed pearls—taking 140 to 240 unhurried hours per bridal piece.',
     detailMetric: '45,000+ Hand Stitches',
-    image: '/images/macro-embroidery.jpg',
+    image: './images/macro-embroidery.jpg',
     imagePosition: 'object-center',
   },
   {
@@ -261,7 +261,7 @@ export const CRAFT_STAGES: CraftStage[] = [
     description:
       'Once lifted from the frame, each garment is lined in soft pure cotton-mul silk, finished with concealed seam bindings and handcrafted tassel latkans, and presented in a cedar-lined keepsake box.',
     detailMetric: '100% Pure Silk & Lining',
-    image: '/images/bridal-couture-portrait.jpg',
+    image: './images/bridal-couture-portrait.jpg',
     imagePosition: 'object-[center_30%]',
   },
 ];

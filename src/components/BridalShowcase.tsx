@@ -109,7 +109,7 @@ export const BridalShowcase: React.FC<BridalShowcaseProps> = ({
             >
               <img
                 ref={portraitImgRef}
-                src="/images/bridal-couture-portrait.jpg"
+                src="./images/bridal-couture-portrait.jpg"
                 alt="Deep maroon bridal silk Maggam blouse with antique gold peacock zardosi embroidery and ivory tissue saree drape"
                 loading="lazy"
                 className="h-full w-full object-cover object-[center_26%] gpu-layer"
@@ -193,7 +193,7 @@ export const BridalShowcase: React.FC<BridalShowcaseProps> = ({
               <div className="w-full sm:w-44 aspect-[4/3] overflow-hidden bg-[#350C13] shrink-0">
                 <img
                   ref={detailImgRef}
-                  src="/images/hero-maggam-blouse.jpg"
+                  src="./images/hero-maggam-blouse.jpg"
                   alt="Handcrafted bridal Maggam blouse sleeve detail"
                   loading="lazy"
                   className="h-full w-full object-cover gpu-layer"
